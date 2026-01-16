@@ -1,0 +1,9 @@
+Welcome to your new Speed Reader!
+
+This is a sample text file designed help you test the Rapid Serial Visual Presentation (RSVP) functionality of this application.
+
+RSVP is a method of displaying information (generally text) in which text is displayed word-by-word in a fixed focal position. This allows text to be read very rapidly without the need for eye movements.
+
+Try adjusting the Words Per Minute (WPM) slider to find your comfortable reading speed. Most people can comfortably read between 300 and 500 words per minute using this method.
+
+Enjoy your reading experience!
